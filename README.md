@@ -5,8 +5,13 @@ I'm a senior full-stack software engineer with 12+ years of experience building 
 ### What I'm Building
 ~~Entrepreneur~~ Innovator is a better word for me: I love creating. My current ventures:
 
-1. **Sekuire** - the identity and governance layer for autonomous AI agents ("SSL for AI agents"). Cryptographic identity, local-first policy enforcement, and signed audit trails, all built on OAGS, an open standard. SDKs live in TypeScript, Python, and Rust. Site: https://sekuire.ai
-2. **Vwaza Multimedia** - Africa's entertainment platform spanning Music, Studio, Store, and TV. GitHub: https://github.com/Vwaza
+1. **Chia** - subscription billing over mobile money. One type-safe interface over PayChangu, PawaPay and OneKhusa, with an open-source SDK, React components and an MCP server. The hosted platform runs plans, checkout, renewals, retries and weekly payouts. Site: https://usechia.com
+2. **Kazuni** - notifications for the businesses of a continent. Verify a domain, get an API key, send transactional email or run campaigns. SMS is next and WhatsApp is planned, and customers pay by mobile money in their own currency. Site: https://usekazuni.com
+3. **Sekuire** - guardrails and permissions for AI agents. Sekuire enforces the boundaries operators set while the agent runs, not after the fact, with cryptographic identity, signed audit trails and SDKs in TypeScript, Python and Rust. Site: https://sekuire.ai
+4. **Vwaza** - Malawi's all-in-one creator platform: music streaming, podcasts, TV and live video, a merch store, a beats marketplace and direct fan support. Site: https://vwaza.com - GitHub: https://github.com/Vwaza
+5. **Luwawa** - HR, payroll and hiring for companies in Malawi. A public job board and applicant pipeline on one side; employees, leave, expenses, equipment and payroll on the other. Site: https://luwawahr.com
+
+Chia, Kazuni and Luwawa are built by Fickson Limited, my company in Malawi, and run on each other: Luwawa sends email through Kazuni, and both bill through Chia.
 
 ### Technologies I Work With
 - **TypeScript / JavaScript** - React, Next.js, Node.js, Fastify, Koa
@@ -26,10 +31,11 @@ I'm a senior full-stack software engineer with 12+ years of experience building 
 
 ### Areas I Care About
 1. AI agent infrastructure and developer tooling
-2. Digital Media
-3. FinTech
-4. eCommerce
-5. Digital Healthcare
+2. Payments and messaging infrastructure for Africa
+3. Digital Media
+4. FinTech
+5. eCommerce
+6. Digital Healthcare
 
 ### Get In Touch
 - LinkedIn: https://www.linkedin.com/in/joelfickson
