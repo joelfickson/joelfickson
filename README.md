@@ -1,43 +1,25 @@
-## Hi, I'm Joel (Fickson Ngozo)
+## Hi, I'm Joel Fickson Ngozo
 
-I'm a senior full-stack software engineer with 12+ years of experience building software [professional since 2013, wrote my first line of code in 2010]. By day I'm a **Developer Success Engineer at Vercel**, helping teams ship faster on the web. By night I build companies. I learn fast, love a hard problem, and think the best engineers are also good teachers.
+Senior software engineer building AI agent infrastructure, runtime trust layers, and developer platforms (writing code since 2010, professionally since 2013).
 
-### What I'm Building
-~~Entrepreneur~~ Innovator is a better word for me: I love creating. My current ventures:
+At **Vercel**, I work directly with customers' engineering teams on their production web, cloud, and AI workloads across modern frameworks, serverless and edge runtimes, caching, builds/CI, and the AI SDK - digging into real codebases, reviewing architectures, building minimal reproductions, and feeding runtime edge cases back to Product and Engineering. Previously, I spent 3.5+ years as a Senior Full Stack Software Engineer at **commercetools** working on agentic commerce (Agent Gateway and AI Hub), commercetools Connect, and enterprise B2B starter kits.
 
-1. **Chia** - subscription billing over mobile money. One type-safe interface over PayChangu, PawaPay and OneKhusa, with an open-source SDK, React components and an MCP server. The hosted platform runs plans, checkout, renewals, retries and weekly payouts. Site: https://usechia.com
-2. **Kazuni** - notifications for the businesses of a continent. Verify a domain, get an API key, send transactional email or run campaigns. SMS is next and WhatsApp is planned, and customers pay by mobile money in their own currency. Site: https://usekazuni.com
-3. **Sekuire** - guardrails and permissions for AI agents. Sekuire enforces the boundaries operators set while the agent runs, not after the fact, with cryptographic identity, signed audit trails and SDKs in TypeScript, Python and Rust. Site: https://sekuire.ai
-4. **Vwaza** - Malawi's all-in-one creator platform: music streaming, podcasts, TV and live video, a merch store, a beats marketplace and direct fan support. Site: https://vwaza.com - GitHub: https://github.com/Vwaza
-5. **Luwawa** - HR, payroll and hiring for companies in Malawi. A public job board and applicant pipeline on one side; employees, leave, expenses, equipment and payroll on the other. Site: https://luwawahr.com
+### Selected Open Source & Systems
 
-Chia, Kazuni and Luwawa are built by Fickson Limited, my company in Malawi, and run on each other: Luwawa sends email through Kazuni, and both bill through Chia.
+- **[Codelight](https://github.com/joelfickson/codelight)** - 8-crate Rust AI coding agent for the terminal (Tokio) with tool orchestration, `SKILL.md` progressive loading, BM25 search, AI Gateway integration, and runtime safety guardrails (token-pattern command allowlists, shell-injection guards, approval modals).
+- **[Likoma](https://github.com/joentrust/likoma)** - Native PDF reader for macOS and Windows built with Rust, GPUI, and PDFium.
+- **[OAGS](https://github.com/joentrust/oags) & [Sekuire CLI](https://github.com/joentrust/sekuire-cli)** - Open Agent Governance Specification and Rust CLI for cryptographic agent identity (`Ed25519`/`BLAKE3`), artifact signing, and real-time tool-call policy enforcement.
+- **[Duet](https://github.com/joelfickson/duet)** - Collaborative AI sessions where multiple people share a live context and get responses calibrated to how they think.
+- **[rust-memory-bench](https://github.com/joelfickson/rust-memory-bench)** - Checksum-verified peak memory and allocation benchmarks for identical AI workloads across Rust, Zig, Go, and TypeScript.
+- **[Vwaza](https://vwaza.com)** - Multi-product creator and streaming platform built on TypeScript, React, Cloudflare Workers, and PostgreSQL, featuring OAuth/PAT MCP servers, an internal AI assistant backed by a 74-case offline eval suite, feature flags, and content-addressed R2 CI caches.
 
-### Technologies I Work With
-- **TypeScript / JavaScript** - React, Next.js, Node.js, Fastify, Koa
-- **Rust** - Axum, plus systems and SDK work
-- **Kotlin / Swift** - native mobile, including Kotlin Multiplatform (KMP)
-- **Dart** - Flutter
-- **Java** - Spring Boot (who doesn't love "3 billion devices run...")
-- **PHP** - Symfony (every developer from my era writes PHP)
-- **Go** - sprinkled in when I want the control
-- **Python** - `if (project_needs_python) I.write(it)`
-- **GraphQL**
+### Stack
 
-### A Few Things About Me
-1. Web servers are home: I'll let you RESTfully, as long as the `C8H10N4O2` keeps flowing.
-2. Decent mobile dev: I'll back myself on implementation.
-3. I suck at UI/UX design, but implementation? Bet.
+- **Languages:** Rust, TypeScript, Python, Go, SQL, Kotlin, Swift
+- **Systems, Web & Agent Runtimes:** Tokio, Axum, GPUI, Node.js, Fastify, Next.js, React, GraphQL, MCP, OAuth 2.0/OIDC, Ed25519
+- **Cloud & Data:** Vercel, Cloudflare Workers & R2, AWS, Kubernetes, Terraform, PostgreSQL, TimescaleDB, Redis
 
-### Areas I Care About
-1. AI agent infrastructure and developer tooling
-2. Payments and messaging infrastructure for Africa
-3. Digital Media
-4. FinTech
-5. eCommerce
-6. Digital Healthcare
+### Links
 
-### Get In Touch
 - LinkedIn: https://www.linkedin.com/in/joelfickson
-- X (Twitter): https://x.com/joelfickson
-- Medium: https://medium.com/@joelfickson
+- X: https://x.com/joelfickson
